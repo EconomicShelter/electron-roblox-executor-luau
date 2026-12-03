@@ -1,0 +1,6 @@
+{
+  "application": "Electron Roblox Executor",
+  "version": "v2.8.7",
+  "platform": "Windows x64",
+  "autoBackup": true
+}
